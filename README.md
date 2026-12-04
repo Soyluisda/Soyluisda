@@ -2,13 +2,9 @@
   <a href="https://github.com/Soyluisda">
     <img src="banner.svg" alt="Luis David Almentero Ballesteros - Frontend Engineer" width="100%">
   </a>
-  <br>
-  <img src="https://github.com/Soyluisda.png?size=200" alt="Foto de Luis David" width="150" height="150" style="border-radius:50%;border:3px solid #58a6ff">
 </p>
 
 <div align="center">
-
-# Luis David Almentero Ballesteros
 
 **Frontend Engineer · Python & JavaScript · APIs RESTful · Linux**
 
