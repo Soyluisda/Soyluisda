@@ -78,6 +78,14 @@ Aplico **arquitectura limpia** y **Clean Code** para entregar soluciones robusta
 
 ---
 
+## 🎮 Contribuciones
+
+<p align="center">
+  <img src="tetris.svg" alt="Tablero de contribuciones de GitHub estilo Tetris" width="100%">
+</p>
+
+---
+
 ## 💼 Experiencia
 
 ### Ingeniero de Sistemas · Vive Patrimonio
