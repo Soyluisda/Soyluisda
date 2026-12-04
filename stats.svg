@@ -4,7 +4,7 @@
       <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/>
     </linearGradient>
     <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/>
+      <stop offset="0" stop-color="#3fb950"/><stop offset="1" stop-color="#56d364"/>
     </linearGradient>
   </defs>
   <rect width="480" height="340" rx="16" fill="url(#bg)" stroke="#30363d"/>
@@ -12,12 +12,12 @@
   <text x="28" y="64" fill="#f0f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">GitHub Stats</text>
   <text x="452" y="64" text-anchor="end" fill="#8b949e" font-family="Segoe UI,Arial,sans-serif" font-size="13">@Soyluisda</text>
 
-  <circle cx="34" cy="106" r="5" fill="#58a6ff"/>
+  <circle cx="34" cy="106" r="5" fill="#3fb950"/>
   <text x="52" y="111" fill="#8b949e" font-family="Segoe UI,Arial,sans-serif" font-size="14">Contribuciones (último año)</text>
   <text x="452" y="111" text-anchor="end" fill="#f0f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">48</text>
   <line x1="28" y1="130" x2="452" y2="130" stroke="#30363d"/>
 
-  <circle cx="34" cy="158" r="5" fill="#bc8cff"/>
+  <circle cx="34" cy="158" r="5" fill="#56d364"/>
   <text x="52" y="163" fill="#8b949e" font-family="Segoe UI,Arial,sans-serif" font-size="14">Repositorios públicos</text>
   <text x="452" y="163" text-anchor="end" fill="#f0f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">3</text>
   <line x1="28" y1="182" x2="452" y2="182" stroke="#30363d"/>
