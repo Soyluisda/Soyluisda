@@ -34,12 +34,7 @@
 
 ---
 
-## 📈 Números y contribuciones
-
-<p align="center">
-  <img src="stats.svg" alt="Estadísticas de GitHub" width="49%">
-  <img src="lenguajes.svg" alt="Lenguajes más usados" width="49%">
-</p>
+## 🎮 Contribuciones
 
 <p align="center">
   <img src="tetris.svg" alt="Contribuciones estilo Tetris" width="100%">
