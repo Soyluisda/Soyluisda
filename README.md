@@ -76,12 +76,8 @@ Aplico **arquitectura limpia** y **Clean Code** para entregar soluciones robusta
 ## 📈 Estadísticas
 
 <p align="center">
-  <a href="https://github.com/Soyluisda">
-    <img src="https://github-readme-stats.vercel.app/api?username=Soyluisda&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub">
-  </a>
-  <a href="https://github.com/Soyluisda">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Soyluisda&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados">
-  </a>
+  <img src="stats.svg" alt="Estadísticas de GitHub" width="49%">
+  <img src="lenguajes.svg" alt="Lenguajes más usados" width="49%">
 </p>
 
 ---
