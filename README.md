@@ -21,6 +21,14 @@
 
 ---
 
+## 👋 Hola, soy Luis David
+
+Ingeniero de Sistemas titulado, enfocado en frontend y Python: páginas web, automatizaciones y APIs REST con arquitectura limpia y Clean Code.
+
+📍 Montería, Colombia · Disponible para proyectos remotos
+
+---
+
 ## 📊 Habilidades
 
 <p align="center">
@@ -57,33 +65,17 @@
 | Ingeniero de Sistemas | Vive Patrimonio | Mar 2026 – Actual |
 | Desarrollador de Automatización | Freelance | 2025 |
 
-<details>
-<summary>Ver detalle</summary>
-
-**Vive Patrimonio** — web de la empresa, mantenimiento de sistemas en producción, refactorización y resolución de incidencias.
-
-**Freelance** — RPA en Python para carga de documentos clínicos (Tkinter, `.exe`) e historia clínica portable offline que genera PDF desde plantillas HTML.
-
-</details>
-
 ---
 
 ## 🎓 Formación
 
 **Ingeniería de Sistemas** · Universidad de Córdoba · 2020 – 2025
 
-<details>
-<summary>Certificaciones y matrícula</summary>
-
 ![SENA Ciberseguridad](https://img.shields.io/badge/SENA-Ciberseguridad-48h-3fb950?style=for-the-badge)
 ![HPE AI & Cybersecurity](https://img.shields.io/badge/HPE-AI_%26_Cybersecurity-8h-3fb950?style=for-the-badge)
 ![SENA RRHH](https://img.shields.io/badge/SENA-Recursos_Humanos-40h-3fb950?style=for-the-badge)
 ![UdeC Web Cloud](https://img.shields.io/badge/UdeC-Aplicaciones_Web_en_la_Nube-120h-3fb950?style=for-the-badge)
 ![Congreso Ingeniería de Sistemas](https://img.shields.io/badge/Universidad_del_Si%C3%BAn-Congreso_2023-3fb950?style=for-the-badge)
-
-Matrícula profesional: 081122-0820533 COR · Resolución RN2026NALA012214
-
-</details>
 
 ---
 
@@ -96,13 +88,6 @@ Matrícula profesional: 081122-0820533 COR · Resolución RN2026NALA012214
 | RPA de documentos clínicos | Python · Tkinter |
 | POS Mesero | Next.js · Tailwind · Supabase |
 | Web corporativa | Frontend · Python · Linux |
-
-<details>
-<summary>Dato curioso</summary>
-
-> "El código limpio no se escribe siguiendo un conjunto de reglas. Escribes tu código primero y después lo limpias." — Robert C. Martin
-
-</details>
 
 ---
 
